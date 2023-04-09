@@ -27,17 +27,8 @@ operating system.
 ![image](https://user-images.githubusercontent.com/22677953/230759667-4c195a62-5ddc-4a44-89a3-995ad69c766f.png)
 * Basic commands: Container
 
-**docker container run <image>**
+![image](https://user-images.githubusercontent.com/22677953/230759699-46e4a918-2064-4487-8a5c-abbfc5868250.png)
 
-**docker container ls | docker container ls –a**
-
-**docker ps | docker ps -a**
-
-**docker container stop <container_id>**
-
-**docker container prune**
-
-**docker container exec <container_id> <command>**
 
 * Container Life Cycle
 
