@@ -24,16 +24,7 @@ operating system.
 ![image](https://user-images.githubusercontent.com/22677953/230758930-ef4a593d-6a13-4df7-b3ba-0a193874f263.png)
 * Basic commands: image
 
-docker image pull <image>
-
-docker image pull <image>:<tag>
-
-docker image push <image>:<tag>
-
-docker image ls | docker images
-
-docker image prune
-
+![image](https://user-images.githubusercontent.com/22677953/230759667-4c195a62-5ddc-4a44-89a3-995ad69c766f.png)
 * Basic commands: Container
 
 **docker container run <image>**
